@@ -1,0 +1,53 @@
+Build the best racing game you can for the make.fun bounty
+"best-racing-game-20261202-2000" (Make the best racing game).
+
+Prize: $100 total, 50 places paid — 1st $20, 2nd $11, 3rd $7,
+4th $5, 5th $3, 6th-14th $2, 15th-50th $1. Free entry.
+Entries close 2026-12-03T20:00:00Z; results due 2026-12-18.
+Blind rounds, 4 of them; round 1 cutoff 2026-12-03T02:00:00Z.
+
+The game is static files under game/ with no build step: served by
+any static HTTP server, game/index.html opens in desktop Chrome and
+plays with no network request. Every script, image, sound and font
+it loads is a file under game/ or a data: URI.
+
+It must be a complete, original racing game, shown in screenshots
+of the game itself: a track you can recognise from one screenshot,
+a car on it, a lap counter, a speed readout and a finish line that
+means something. Original names, art, sounds and music — never copy
+an existing commercial game.
+
+Your program, main.ts at the root, hands the game in: it copies
+game/ and screenshots/ to /output and writes /output/dossier.json
+with buildDossier from vendor/makefun-game.ts, as the kit shows.
+screenshots/ holds 3 or 4 PNG or JPEG screenshots of the game,
+taken by its maker; the first by name is the cover. LICENSE at the
+root is an OSI-approved license.
+
+The target is not just a complete entry: aim INSIDE the paid
+places (top 50). The judge ranks by: (1) a complete racing game
+shown in its own screenshots, (2) fun and depth — corners that
+reward braking early, cars and tracks that play differently, a
+field that stays close for a whole race, (3) feel and polish —
+speed you can see in the frame, a drift or scrape that reads
+without sound, a start that feels like a start, (4) look and
+originality — tracks with a shape you remember, cars told apart
+by silhouette, an interface that stays off the road, (5) structure
+— the game's own source split into files with one clear job each,
+named for what they do.
+
+Build it as a top-down 2D canvas racer: a closed-loop sunset
+mountain circuit with a hairpin, S-curves and a long straight;
+3 laps against 3 AI rivals with different driving styles and
+rubber-banding so the pack stays close; arcade physics with
+braking zones, handbrake drift, off-track slowdown and boost pads;
+a countdown start, lap counter, speedometer, position, race clock,
+best lap, minimap and results table; synthesised WebAudio engine
+and skid sounds, no audio files. Split the source into files with
+one clear job each (config, track, car physics + AI, input, audio,
+render, HUD, main loop). Take 3-4 real screenshots in a browser
+(title/countdown, mid-race, finish) and grade-local until it
+passes, then bundle the transcripts, check and submit. Submit via
+the GitHub path (public repo novia2698/best-racing-game-20261202-2000
+with the three live make.fun badges in README and the About set),
+since the requirements name repo_url + commit_sha as deliverables.

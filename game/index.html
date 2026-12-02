@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ridge GP — Make the best racing game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #14101c; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; background: #3d6b35; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<!-- Ember Ridge GP: a 3-lap top-down sunset circuit racer.
+     No network, no assets: every pixel is drawn on canvas and every
+     sound is synthesised live with WebAudio. -->
+<canvas id="game" aria-label="Ember Ridge GP: a 3-lap sunset circuit race against three rivals. Arrow keys or WASD to drive, Space to drift."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
